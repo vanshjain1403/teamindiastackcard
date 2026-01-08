@@ -1,0 +1,149 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    justify-content: center;
+    display: flex;
+    
+    height:100%;
+    width: 100%;
+    
+}
+
+.card{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    height: 300px;
+    width: 230px;
+    background-color: antiquewhite;
+    border: 1px solid black;
+    border-radius: 20px;
+    overflow: hidden;
+    border-color: blue;
+    
+}
+#card0{
+    
+    rotate: 0deg;
+    
+    z-index: 100;
+}
+#card1{
+    z-index: 99;
+    rotate: -4deg;
+}
+#card2{
+    z-index: 98;
+    rotate: -8deg;
+}
+#card3{
+    z-index: 97;
+    rotate: -12deg;
+}
+#card4{
+    z-index: 96;
+    rotate: -16deg;
+}
+#card5{
+    z-index: 95;
+    rotate: -20deg;
+}
+#card6{
+    z-index: 94;
+    rotate: -24deg;
+}
+#card7{
+    z-index: 93;
+    rotate: -28deg;
+}
+#card8{
+    z-index: 92;
+    rotate: -32deg;
+}
+#card9{
+    z-index: 91;
+    rotate: -36deg;
+}
+#card10{
+    z-index: 90;
+    rotate: -40deg;
+}
+#card11{
+    z-index: 89;
+    rotate: -44deg;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#card0:hover{
+    z-index: 500;
+    border-color: gold;
+}
+
+#card1:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card2:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card3:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card4:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card5:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card6:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card7:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card8:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card9:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card10:hover{
+    z-index: 500;
+    border-color: gold;
+}
+#card11:hover{
+    z-index: 500;
+    border-color: gold;
+}
+h1{
+    
+    margin: 5px;
+    color: blue;
+    border: 3px blue solid;
+    font-size: 150px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
